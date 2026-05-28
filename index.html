@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="LIV — Lady In Vogue premium kadın giyim katalog sitesi." />
+  <title>LIV — Lady In Vogue</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor"></div>
+  <div class="cursor-follower"></div>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-wordmark">L<span>I</span>V</div>
+    <div class="loader-bar"></div>
+  </div>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <a href="#" class="header-logo">L<em>I</em>V</a>
+
+    <nav class="nav">
+      <a href="#home">Ana Sayfa</a>
+      <a href="#categories">Kategoriler</a>
+      <a href="#products">Ürünler</a>
+      <a href="#about">Hakkımızda</a>
+      <a href="#contact">İletişim</a>
+    </nav>
+
+    <div class="nav-icons">
+      <a class="nav-icon" href="#products" aria-label="Ürünler">
+        <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"></circle><path d="M20 20l-3.5-3.5"></path></svg>
+      </a>
+      <a class="nav-icon" href="https://wa.me/905000000000" target="_blank" rel="noopener" aria-label="WhatsApp">
+        <svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.5A8.4 8.4 0 1 1 21 11.5Z"></path><path d="M8.7 8.4c.2 3 2.6 5.4 5.6 6 .5.1 1-.3 1.2-.7l.4-.8c.1-.3 0-.6-.3-.8l-1.2-.7c-.3-.2-.7-.1-.9.2l-.3.4c-.9-.4-1.6-1.1-2-2l.4-.3c.3-.2.4-.6.2-.9l-.7-1.2c-.2-.3-.5-.4-.8-.3l-.8.4c-.5.2-.8.7-.8 1.2Z"></path></svg>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="home">
+    <div class="hero-parallax-bg"></div>
+    <div class="hero-overlay"></div>
+    <div class="hero-depth-layer depth-layer-1"></div>
+    <div class="hero-depth-layer depth-layer-2"></div>
+    <div class="hero-depth-layer depth-layer-3">Lady In Vogue</div>
+    <div class="hero-depth-layer depth-layer-4">New Season</div>
+
+    <div class="hero-content">
+      <div class="hero-eyebrow"><span>Premium Women Boutique</span></div>
+      <h1 class="hero-headline">Lady In <em>Vogue</em></h1>
+      <p class="hero-subtext">
+        Zamansız çizgiler, premium duruş ve modern kadın stilini bir araya getiren seçili koleksiyon.
+      </p>
+      <div class="hero-actions">
+        <a href="#products" class="btn btn-primary"><span>Koleksiyonu Gör</span><span class="btn-arrow">→</span></a>
+        <a href="#contact" class="btn btn-outline-light"><span>İletişim</span></a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint">
+      <div class="scroll-mouse"><div class="scroll-wheel"></div></div>
+      <div class="scroll-label">Scroll</div>
+    </div>
+  </section>
+
+  <!-- Categories -->
+  <section class="categories" id="categories">
+    <div class="categories-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Categories</div>
+        <h2 class="section-title">Seçili <em>Kategoriler</em></h2>
+        <p class="section-subtitle">LIV koleksiyonunu kategoriye göre keşfet.</p>
+      </div>
+
+      <div class="categories-grid">
+        <article class="category-card reveal reveal-delay-1" data-filter="Dresses">
+          <img class="category-card-image" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=900&q=85" alt="Dresses" />
+          <div class="category-card-content">
+            <div class="category-card-label">Evening & Daily</div>
+            <h3 class="category-card-title">Dresses</h3>
+            <span class="category-card-cta">Keşfet <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </article>
+
+        <article class="category-card reveal reveal-delay-2" data-filter="Outerwear">
+          <img class="category-card-image" src="https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=900&q=85" alt="Outerwear" />
+          <div class="category-card-content">
+            <div class="category-card-label">Luxury Layers</div>
+            <h3 class="category-card-title">Outerwear</h3>
+            <span class="category-card-cta">Keşfet <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </article>
+
+        <article class="category-card reveal reveal-delay-3" data-filter="Tops">
+          <img class="category-card-image" src="https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=900&q=85" alt="Tops" />
+          <div class="category-card-content">
+            <div class="category-card-label">Minimal Essentials</div>
+            <h3 class="category-card-title">Tops</h3>
+            <span class="category-card-cta">Keşfet <svg viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Products -->
+  <section class="products" id="products">
+    <div class="products-inner">
+      <div class="section-header reveal">
+        <div class="section-eyebrow">Collection</div>
+        <h2 class="section-title">Öne Çıkan <em>Ürünler</em></h2>
+        <p class="section-subtitle">Ürünler products.json dosyasından otomatik yüklenir.</p>
+      </div>
+
+      <div class="products-filter reveal" id="productsFilter">
+        <button class="filter-btn active" data-filter="all">Tümü</button>
+      </div>
+
+      <div class="products-grid" id="productsGrid">
+        <div class="product-skeleton">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-line medium"></div>
+          <div class="skeleton-line short"></div>
+        </div>
+        <div class="product-skeleton">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-line medium"></div>
+          <div class="skeleton-line short"></div>
+        </div>
+        <div class="product-skeleton">
+          <div class="skeleton-image"></div>
+          <div class="skeleton-line medium"></div>
+          <div class="skeleton-line short"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Marquee -->
+  <section class="marquee-section">
+    <div class="marquee-track">
+      <div class="marquee-item"><span>Lady In Vogue</span><span class="marquee-dot"></span><span>Premium Boutique</span><span class="marquee-dot"></span><span>New Season</span><span class="marquee-dot"></span></div>
+      <div class="marquee-item"><span>Lady In Vogue</span><span class="marquee-dot"></span><span>Premium Boutique</span><span class="marquee-dot"></span><span>New Season</span><span class="marquee-dot"></span></div>
+    </div>
+  </section>
+
+  <!-- Editorial -->
+  <section class="editorial" id="about">
+    <div class="editorial-inner">
+      <div class="editorial-image-wrap reveal-left">
+        <img class="editorial-image" src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?w=900&q=85" alt="LIV editorial fashion" />
+        <div class="editorial-tag"><strong>LIV</strong>2026</div>
+      </div>
+      <div class="editorial-content reveal-right">
+        <div class="section-eyebrow">About LIV</div>
+        <h2 class="editorial-heading">Modern kadının <em>premium</em> gardırobu.</h2>
+        <p class="editorial-text">
+          LIV — Lady In Vogue; sade, güçlü ve lüks algısı yüksek parçaları bir araya getiren kadın giyim markasıdır.
+          Bu site ilk aşamada katalog mantığıyla çalışır. Ürünleri eklemek için products.json dosyasını düzenlemen yeterli.
+        </p>
+        <div class="editorial-stats">
+          <div><div class="stat-num">40<sup>+</sup></div><div class="stat-label">Ürün</div></div>
+          <div><div class="stat-num">24<sup>/7</sup></div><div class="stat-label">Online</div></div>
+          <div><div class="stat-num">LIV</div><div class="stat-label">Boutique</div></div>
+        </div>
+        <a href="#products" class="btn btn-outline-dark"><span>Ürünleri Gör</span><span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Newsletter -->
+  <section class="newsletter" id="contact">
+    <div class="newsletter-inner reveal">
+      <h2 class="newsletter-title">LIV dünyasına <em>katıl.</em></h2>
+      <p class="newsletter-text">Yeni sezon ürünleri ve özel koleksiyon duyuruları için takipte kal.</p>
+      <form class="newsletter-form" onsubmit="event.preventDefault(); alert('Teşekkürler!');">
+        <input class="newsletter-input" type="email" placeholder="E-POSTA ADRESİNİZ" />
+        <button class="newsletter-btn" type="submit">Kaydol</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-brand-name">L<em>I</em>V</div>
+          <p class="footer-brand-desc">Lady In Vogue — premium kadın giyim ve butik katalog deneyimi.</p>
+          <div class="footer-social">
+            <a class="social-link" href="#" aria-label="Instagram"><svg viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="5"></rect><circle cx="12" cy="12" r="3"></circle><circle cx="17.5" cy="6.5" r="1"></circle></svg></a>
+            <a class="social-link" href="https://wa.me/905000000000" aria-label="WhatsApp"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.4 8.4 0 0 1-12.3 7.4L3 20.5l1.7-5.5A8.4 8.4 0 1 1 21 11.5Z"></path></svg></a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Koleksiyon</h4>
+          <ul class="footer-links">
+            <li><a href="#products">Tüm Ürünler</a></li>
+            <li><a href="#categories">Kategoriler</a></li>
+            <li><a href="#products">Yeni Gelenler</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">Marka</h4>
+          <ul class="footer-links">
+            <li><a href="#about">Hakkımızda</a></li>
+            <li><a href="#contact">İletişim</a></li>
+            <li><a href="#">KVKK</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4 class="footer-col-title">İletişim</h4>
+          <ul class="footer-links">
+            <li><a href="https://wa.me/905000000000">WhatsApp</a></li>
+            <li><a href="#">Instagram</a></li>
+            <li><a href="mailto:info@liv.com">info@liv.com</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p class="footer-copy">© 2026 LIV — Lady In Vogue. All rights reserved.</p>
+        <div class="footer-legal"><a href="#">Privacy</a><a href="#">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

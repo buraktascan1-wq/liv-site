@@ -1,0 +1,1 @@
+Ürün fotoğraflarını bu klasöre koy. products.json içindeki image alanı images/foto-adi.jpg şeklinde olmalı.

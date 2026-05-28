@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "name": "Velvet Noir Blazer",
+    "category": "Outerwear",
+    "price": 4850,
+    "currency": "TL",
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?w=600&q=80",
+    "colors": ["#1a1a1a", "#8B6F5E", "#2C3E50"]
+  },
+  {
+    "id": 2,
+    "name": "Silk Reverie Dress",
+    "category": "Dresses",
+    "price": 6200,
+    "currency": "TL",
+    "badge": "Bestseller",
+    "image": "https://images.unsplash.com/photo-1566174053879-31528523f8ae?w=600&q=80",
+    "colors": ["#C9A96E", "#E8D5B7", "#1a1a1a"]
+  },
+  {
+    "id": 3,
+    "name": "Obsidian Trench",
+    "category": "Outerwear",
+    "price": 8900,
+    "currency": "TL",
+    "badge": null,
+    "image": "https://images.unsplash.com/photo-1539109136881-3be0616acf4b?w=600&q=80",
+    "colors": ["#1a1a1a", "#4A4A4A", "#8B7355"]
+  },
+  {
+    "id": 4,
+    "name": "Ivory Satin Blouse",
+    "category": "Tops",
+    "price": 2950,
+    "currency": "TL",
+    "badge": "Limited",
+    "image": "https://images.unsplash.com/photo-1434389677669-e08b4cac3105?w=600&q=80",
+    "colors": ["#F5F0E8", "#E8D5B7", "#D4B896"]
+  },
+  {
+    "id": 5,
+    "name": "Midnight Couture Gown",
+    "category": "Dresses",
+    "price": 12500,
+    "currency": "TL",
+    "badge": "Exclusive",
+    "image": "https://images.unsplash.com/photo-1496747611176-843222e1e57c?w=600&q=80",
+    "colors": ["#0D0D1A", "#1a1a3e", "#C9A96E"]
+  },
+  {
+    "id": 6,
+    "name": "Cashmere Cloud Coat",
+    "category": "Outerwear",
+    "price": 9750,
+    "currency": "TL",
+    "badge": "New",
+    "image": "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?w=600&q=80",
+    "colors": ["#E8E0D0", "#C4B5A0", "#8B7355"]
+  }
+]
