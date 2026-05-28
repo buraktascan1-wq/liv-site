@@ -214,15 +214,16 @@ img {
 
 .nav a {
   font-family: var(--font-body);
-  font-size: 0.7rem;
-  font-weight: 500;
-  letter-spacing: 0.18em;
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.22em;
   text-transform: uppercase;
-  color: var(--gray-dark);
+  color: #111111;
   text-decoration: none;
   position: relative;
   padding-bottom: 2px;
   transition: color 0.3s;
+  text-shadow: 0 1px 8px rgba(255,255,255,0.65);
 }
 
 .nav a::after {
